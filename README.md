@@ -1,22 +1,31 @@
-# 👋 Hi, I'm Sheikh
+# Muhammad Younas Sohail
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sheikh357)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ysohail357@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](#)
+**AI engineering · Data science · Cloud infrastructure**
 
----
+I build retrieval systems, train machine learning models and test how applications handle sensitive data. My current interests include agentic AI, retrieval-augmented generation and MLOps.
 
-## 🧠 Data Scientist | ML Engineer | AI & LLM Builder
+[LinkedIn](https://www.linkedin.com/in/muhammad-younas-sohail-b5a753225/) · [Project portfolio](#projects)
 
-> Building intelligent systems — from deep learning models to production RAG pipelines and agentic AI.
+## Featured work
 
-- 🔭 Working on **Agentic AI, LLMs & RAG Systems**
-- 🌱 Exploring **MLOps, LangGraph, and Multi-Agent Systems**
-- 💬 Ask me about **Machine Learning, NLP, Python, Docker, Kubernetes**
-- 🎓 **CodSoft Data Science Intern** | **KDD Research Intern**
-- ⚡ I turn complex data problems into intelligent, deployable solutions
+### [CareWell — Azure medical records vault](https://github.com/sheikh357/azure-healthcare-secure-medical-records-vault)
 
----
+In a simulated hospital lab, I tested whether a finalized report could be deleted and whether a working report could be recovered. Azure blocked the deletion, and I restored an earlier version of the working file.
+
+[Architecture](https://github.com/sheikh357/azure-healthcare-secure-medical-records-vault/blob/main/architecture/design.md) · [Test evidence](https://github.com/sheikh357/azure-healthcare-secure-medical-records-vault/tree/main/screenshots) · [Case study](https://github.com/sheikh357/azure-healthcare-secure-medical-records-vault/blob/main/docs/Case-study.pdf)
+
+## Projects
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| [🛡️ Secure Multi-Tenant RAG System](https://github.com/sheikh357/secure-multi-tenant-rag-system) | Production-ready RAG with ACL enforcement & PII protection | Python, LLMs, RAG |
+| [✈️ Real-Time Airspace Copilot](https://github.com/sheikh357/real-time-airspace-copilot-) | Agentic AI for live airspace monitoring using LangGraph & Groq | LangGraph, Groq, OpenSky |
+| [😊 Facial Expression CNN](https://github.com/sheikh357/-facial-expression-valence-arousal-cnn) | 8-class emotion + valence/arousal with ResNet50 & EfficientNetB0 | TensorFlow, Transfer Learning |
+| [⚖️ Legal Clause Similarity](https://github.com/sheikh357/CS452-A2-Legal-Clause-Similarity) | BiLSTM + Attention for legal clause similarity detection | PyTorch, NLP, BiLSTM |
+| [🎵 Music Recommendation System](https://github.com/sheikh357/Music_Recommendation_System) | LSH-based recommendation over 3,415 audio files | Python, LSH, Jupyter |
+| [⚙️ ML CI/CD Pipeline](https://github.com/sheikh357/ml-cicd-pipeline-v7) | End-to-end CI/CD pipeline for ML projects | Python, CI/CD, MLOps |
+| [🧠 Mental Health AI Tracker](https://github.com/sheikh357/mental-health-tracker) | AI-powered mental health tracking web app | AI, Python |
+| [☸️ Microservices on Kubernetes](https://github.com/sheikh357/microservices-auth-k8s) | Full-stack auth with React, Node.js, Docker & K8s | JS, Docker, K8s |
 
 ## 🛠️ Tech Stack
 
@@ -48,21 +57,6 @@
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [🛡️ Secure Multi-Tenant RAG System](https://github.com/sheikh357/secure-multi-tenant-rag-system) | Production-ready RAG with ACL enforcement & PII protection | Python, LLMs, RAG |
-| [✈️ Real-Time Airspace Copilot](https://github.com/sheikh357/real-time-airspace-copilot-) | Agentic AI for live airspace monitoring using LangGraph & Groq | LangGraph, Groq, OpenSky |
-| [😊 Facial Expression CNN](https://github.com/sheikh357/-facial-expression-valence-arousal-cnn) | 8-class emotion + valence/arousal with ResNet50 & EfficientNetB0 | TensorFlow, Transfer Learning |
-| [⚖️ Legal Clause Similarity](https://github.com/sheikh357/CS452-A2-Legal-Clause-Similarity) | BiLSTM + Attention for legal clause similarity detection | PyTorch, NLP, BiLSTM |
-| [🎵 Music Recommendation System](https://github.com/sheikh357/Music_Recommendation_System) | LSH-based recommendation over 3,415 audio files | Python, LSH, Jupyter |
-| [⚙️ ML CI/CD Pipeline](https://github.com/sheikh357/ml-cicd-pipeline-v7) | End-to-end CI/CD pipeline for ML projects | Python, CI/CD, MLOps |
-| [🧠 Mental Health AI Tracker](https://github.com/sheikh357/mental-health-tracker) | AI-powered mental health tracking web app | AI, Python |
-| [☸️ Microservices on Kubernetes](https://github.com/sheikh357/microservices-auth-k8s) | Full-stack auth with React, Node.js, Docker & K8s | JS, Docker, K8s |
 
 ---
 
