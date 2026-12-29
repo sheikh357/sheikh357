@@ -14,6 +14,12 @@ In a simulated hospital lab, I tested whether a finalized report could be delete
 
 [Architecture](https://github.com/sheikh357/azure-healthcare-secure-medical-records-vault/blob/main/architecture/design.md) · [Test evidence](https://github.com/sheikh357/azure-healthcare-secure-medical-records-vault/tree/main/screenshots) · [Case study](https://github.com/sheikh357/azure-healthcare-secure-medical-records-vault/blob/main/docs/Case-study.pdf)
 
+### [NovaBank — Azure multi-region secure network](https://github.com/sheikh357/novabank-azure-hub-spoke)
+
+In a simulated banking lab during my PSEB cloud infrastructure training, I deployed a West US hub and private workloads in Germany West Central and Japan East. I validated firewall-controlled HTTPS, blocked inter-spoke SSH, and analyzed 250 structured firewall log records. The lab was decommissioned after evidence capture.
+
+[Architecture](https://github.com/sheikh357/novabank-azure-hub-spoke/blob/main/architecture/novabank-architecture.png) · [Implementation](https://github.com/sheikh357/novabank-azure-hub-spoke/blob/main/docs/implementation.md) · [Test evidence](https://github.com/sheikh357/novabank-azure-hub-spoke/blob/main/docs/validation.md) · [LinkedIn showcase](https://www.linkedin.com/feed/update/urn:li:activity:7543673083476283393/)
+
 ## Projects
 
 | Project | Description | Tech |
@@ -49,6 +55,10 @@ In a simulated hospital lab, I tested whether a finalized report could be delete
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**Cloud Infrastructure & Security**
+
+Microsoft Azure · Azure Firewall · VNet Peering · Azure Bastion · NSGs · Log Analytics · KQL
 
 **Backend & DevOps**
 
