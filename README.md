@@ -12,7 +12,7 @@ I build retrieval systems, train machine learning models and test how applicatio
 
 In a simulated e-commerce lab during my PSEB cloud infrastructure training, I built a zone-distributed web tier with Application Gateway WAF v2 and private VM Scale Sets. A 166,135-request HTTP load test returned zero failures; a separate controlled CPU workload verified reactive scaling from 2 to 4 and back to 2 instances within a four-vCPU quota. The lab was decommissioned after evidence capture.
 
-[Architecture](https://github.com/sheikh357/shopbazaar-azure-autoscaling/blob/main/architecture/shopbazaar-architecture.png) · [Implementation](https://github.com/sheikh357/shopbazaar-azure-autoscaling/blob/main/docs/implementation.md) · [Test evidence](https://github.com/sheikh357/shopbazaar-azure-autoscaling/blob/main/docs/validation.md)
+[Architecture](https://github.com/sheikh357/shopbazaar-azure-autoscaling/blob/main/architecture/shopbazaar-architecture.png) · [Implementation](https://github.com/sheikh357/shopbazaar-azure-autoscaling/blob/main/docs/implementation.md) · [Test evidence](https://github.com/sheikh357/shopbazaar-azure-autoscaling/blob/main/docs/validation.md) · [LinkedIn showcase](https://www.linkedin.com/feed/update/urn:li:activity:7544296174330073089/)
 
 ### [CareWell — Azure medical records vault](https://github.com/sheikh357/azure-healthcare-secure-medical-records-vault)
 
