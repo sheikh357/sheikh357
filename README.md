@@ -8,6 +8,12 @@ I build retrieval systems, train machine learning models and test how applicatio
 
 ## Featured work
 
+### [Faisal Textiles — Azure industrial IoT machine health monitoring](https://github.com/sheikh357/faisal-textiles-azure-iot)
+
+In a simulated manufacturing lab during my PSEB cloud infrastructure training, I connected two independently authenticated looms to Azure IoT Hub and processed their telemetry with Stream Analytics. I verified 20 readings, 15 one-minute Cosmos DB aggregation records, six above-threshold readings across five affected windows, and automated Gmail alerts through Logic Apps. Repeated blob notifications highlighted the importance of event-level deduplication in production streaming systems.
+
+[Architecture](https://github.com/sheikh357/faisal-textiles-azure-iot/blob/main/architecture/architecture.png) · [Implementation](https://github.com/sheikh357/faisal-textiles-azure-iot/blob/main/docs/reproduction.md) · [Test evidence](https://github.com/sheikh357/faisal-textiles-azure-iot/tree/main/evidence) · [Stream Analytics SQL](https://github.com/sheikh357/faisal-textiles-azure-iot/blob/main/queries/stream-analytics.sql)
+
 ### [ShopBazaar — Azure autoscaling web tier](https://github.com/sheikh357/shopbazaar-azure-autoscaling)
 
 In a simulated e-commerce lab during my PSEB cloud infrastructure training, I built a zone-distributed web tier with Application Gateway WAF v2 and private VM Scale Sets. A 166,135-request HTTP load test returned zero failures; a separate controlled CPU workload verified reactive scaling from 2 to 4 and back to 2 instances within a four-vCPU quota. The lab was decommissioned after evidence capture.
@@ -65,6 +71,10 @@ In a simulated banking lab during my PSEB cloud infrastructure training, I deplo
 **Cloud Infrastructure & Security**
 
 Microsoft Azure · Azure Firewall · VNet Peering · Azure Bastion · NSGs · Log Analytics · KQL · VM Scale Sets · Application Gateway WAF · Azure Monitor · Azure Load Testing
+
+**Streaming & IoT Data Engineering**
+
+Azure IoT Hub · Azure Stream Analytics · Azure Cosmos DB for NoSQL · Azure Blob Storage · Azure Logic Apps · Streaming SQL
 
 **Backend & DevOps**
 
